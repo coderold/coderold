@@ -20,6 +20,15 @@ An ambitious MMORPG Crypto Game developed with Unity (C#), deeply inspired by Fi
 - Asset creation and integration (UI assets, game visuals)
 - Backend-related game mechanics and systems
 
+## 🏢 Our Startup
+
+What started as our thesis is now a two-part startup:
+
+- **Echoes of Bathala** — our flagship massive multiplayer RPG, serving as a live proof of concept
+- **A multiplayer Backend-as-a-Service (BaaS)** — built for game studios who need to support large player and entity counts at a stable 60Hz tick, without the cost and complexity of typical cloud multiplayer infrastructure
+
+🔗 **[projectechoes.studio](https://projectechoes.studio/)** — our site, covering the vision, the team, and how to get in touch
+
 ## 🛠️ Tech Stack
 
 ### Backend & Fullstack
