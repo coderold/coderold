@@ -55,3 +55,5 @@ What started as our thesis is now a two-part startup:
 ### Game & Hardware
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=coderold&theme=tokyonight-duo&hide_border=true)](https://git.io/streak-stats)
